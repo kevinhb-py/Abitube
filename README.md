@@ -27,6 +27,4 @@ Ejecuta `abitube.exe` desde la carpeta de la compilación junto con `libmpv-2.dl
 - Tema granate y logo adaptado desde logo.webp.
 - El botón Imagen en imagen y la tecla I abren la ventana flotante sobre otras aplicaciones.
 - La apertura automática al minimizar se activa en Configuración, Reproductor.
-- El logo de Acerca de contiene un apartado personal que se muestra u oculta con cinco clics.
-
-Doble clic en el logo de la cabecera de Inicio muestra el mensaje personal durante 32 segundos y luego se desvanece. También sigue disponible en Configuración, Acerca de.
+- El logo de Acerca de contiene un apartado personal secreto
